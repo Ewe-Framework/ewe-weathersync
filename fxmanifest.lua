@@ -10,12 +10,12 @@ version '0.0.1'
 
 -- Manifest
 shared_scripts {
-    'shared.lua'
+    'shared/shared.lua'
 }
 
 client_scripts {
-    'client.lua'
-} 
+    'client/client.lua'
+}
 
 server_scripts {
     'config.lua',
