@@ -4,7 +4,7 @@ game 'gta5'
 
 -- Resource Information
 author 'Ewe Framework'
-description 'Weather Sync'
+description 'Weather Synchronization'
 url 'https://www.eweframework.dev'
 version '0.0.1'
 
